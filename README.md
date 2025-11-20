@@ -159,10 +159,9 @@ We welcome contributions in the following areas:
 
 Connect with the Logia community:
 
-- **Discord:** [discord.logia.app](https://discord.logia.app)
-- **Twitter/X:** [@LogiaProtocol](https://twitter.com/LogiaProtocol)
-- **GitHub:** [github.com/logia-dev](https://github.com/logia-dev)
-- **Email:** [support@logia.app](mailto:support@logia.app)
+- **Twitter/X:** [@LogiaTerminal](https://x.com/LogiaTerminal)
+- **GitHub:** [github.com/Logiaterminal](https://github.com/Logiaterminal)
+- **Website:** [logiaterminal.com](https://logiaterminal.com)
 
 ## 🔒 Security
 
